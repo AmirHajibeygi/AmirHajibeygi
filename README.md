@@ -8,7 +8,7 @@
 
 **Modeling complex processes, designing controllers, and connecting algorithms to engineering systems.**
 
-[Featured work](#featured-work) · [Research projects](#selected-projects) · [Methods & tools](#methods--tools) · [ORCID](https://orcid.org/0009-0002-9485-4535) · [Email](mailto:Amir.hajibeygi81@sharif.edu)
+[Featured work](#featured-work) · [Project map](#project-map) · [Research projects](#selected-projects) · [Methods & tools](#methods--tools) · [ORCID](https://orcid.org/0009-0002-9485-4535) · [Email](mailto:Amir.hajibeygi81@sharif.edu)
 
 </div>
 
@@ -83,6 +83,42 @@ Steady-state network equations, nonlinear solution, optional pump continuation, 
 `Numerical methods` `Hydraulics` `Python`
 
 Explore the [full repository collection](https://github.com/AmirHajibeygi?tab=repositories) for work on distillation, transport, heat transfer, and optimization.
+
+## Project map
+
+Explore the full collection by research area:
+
+### Control & experimental systems
+
+- [Ball Plate Fuzzy Neural Control](https://github.com/AmirHajibeygi/Ball-Plate-Fuzzy-Neural-Control) — Ball-and-plate control with fuzzy supervision and experiments.
+- [Photobioreactor Nonlinear Control](https://github.com/AmirHajibeygi/Photobioreactor-Nonlinear-Control) — Nonlinear control and state estimation for a photobioreactor.
+- [Bioethanol Bioreactor Modern Control](https://github.com/AmirHajibeygi/Bioethanol-Bioreactor-Modern-Control) — Multiloop and modern control for a bioethanol bioreactor.
+- [Control Process Simulation](https://github.com/AmirHajibeygi/Control-Process-Simulation) — Dynamic simulation and control of a butane–pentane column.
+
+### Machine learning & process intelligence
+
+- [PFD Computer Vision Digitization](https://github.com/AmirHajibeygi/PFD-Computer-Vision-Digitization) — Recognition and connection tracing in process flow diagrams.
+- [Methyl Formate Distillation LSTM Control](https://github.com/AmirHajibeygi/Methyl-Formate-Distillation-LSTM-Control) — LSTM models and neural control for distillation.
+- [Cuckoo Optimization Neural Distillation Control](https://github.com/AmirHajibeygi/Cuckoo-Optimization-Neural-Distillation-Control) — Cuckoo optimization for neural modeling and control.
+- [Fuzzy Valve Tray Dynamic Simulation](https://github.com/AmirHajibeygi/Fuzzy-Valve-Tray-Dynamic-Simulation) — Fuzzy simulation of distillation-tray behavior.
+
+### Separation & transport
+
+- [McCabe Thiele Unit Operations](https://github.com/AmirHajibeygi/McCabe-Thiele-Unit-Operations) — Graphical binary-distillation stage construction.
+- [Ponchon Savarit Unit Operations](https://github.com/AmirHajibeygi/Ponchon-Savarit-Unit-Operations) — Enthalpy–composition distillation design.
+- [Ethanol Water Sponge Evaporation](https://github.com/AmirHajibeygi/Ethanol-Water-Sponge-Evaporation) — Evaporation and diffusion in a porous spherical sponge.
+
+### Heat transfer
+
+- [Solar Panel Heat Transfer](https://github.com/AmirHajibeygi/Solar-Panel-Heat-Transfer) — Multilayer solar-panel geometry and thermal simulation.
+- [Fin Heat Transfer 2D](https://github.com/AmirHajibeygi/Fin-Heat-Transfer-2D) — Two-dimensional fin and disk temperature calculations.
+- [Fin Heat Transfer 3D](https://github.com/AmirHajibeygi/Fin-Heat-Transfer-3D) — Three-dimensional fin and disk temperature calculations.
+- [Variable Area Fin Numerical Analysis](https://github.com/AmirHajibeygi/Variable-Area-Fin-Numerical-Analysis) — Variable-area fin temperature and heat-flux analysis.
+
+### Numerical engineering
+
+- [Numerical Methods Exercises](https://github.com/AmirHajibeygi/Numerical-Methods-Exercises) — Linear systems and initial-value problem exercises.
+- [Hydraulic Network Newton Homotopy](https://github.com/AmirHajibeygi/Hydraulic-Network-Newton-Homotopy) — Nonlinear hydraulic-network analysis and continuation.
 
 ## Methods & tools
 
