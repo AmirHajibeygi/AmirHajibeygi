@@ -1,12 +1,14 @@
 <div align="center">
 
+<img src="assets/research-banner.png" alt="Illustration of process engineering, control and neural networks" width="100%">
+
 # Amir Hajibeygi
 
 ### Process Systems Engineering · Control · Machine Learning
 
 **Modeling complex processes, designing controllers, and connecting algorithms to engineering systems.**
 
-[Research projects](#selected-projects) · [Methods & tools](#methods--tools) · [ORCID](https://orcid.org/0009-0002-9485-4535) · [Email](mailto:Amir.hajibeygi81@sharif.edu)
+[Featured work](#featured-work) · [Research projects](#selected-projects) · [Methods & tools](#methods--tools) · [ORCID](https://orcid.org/0009-0002-9485-4535) · [Email](mailto:Amir.hajibeygi81@sharif.edu)
 
 </div>
 
@@ -20,20 +22,28 @@ I am interested in how a mathematical model becomes a useful engineering tool: f
 
 **Current interests:** process systems engineering · nonlinear and optimal control · neural dynamic models · computer vision for process diagrams · transport phenomena
 
-## A glimpse of the work
+## Featured work
 
 <table>
 <tr>
-<td width="50%" align="center">
-<a href="https://github.com/AmirHajibeygi/Ball-Plate-Fuzzy-Neural-Control"><img src="https://raw.githubusercontent.com/AmirHajibeygi/Ball-Plate-Fuzzy-Neural-Control/main/images/Figure_01.png" alt="Experimental ball-and-plate platform" width="100%"></a>
-<br><b>Experimental control</b><br>Ball-and-plate platform with fuzzy supervision
-</td>
-<td width="50%" align="center">
-<a href="https://github.com/AmirHajibeygi/PFD-Computer-Vision-Digitization"><img src="https://raw.githubusercontent.com/AmirHajibeygi/PFD-Computer-Vision-Digitization/main/figures/figure_09.png" alt="Process flow diagram digitization result" width="100%"></a>
-<br><b>Process intelligence</b><br>Equipment, streams, and control connections
-</td>
+<td width="50%" align="center"><a href="https://github.com/AmirHajibeygi/Ball-Plate-Fuzzy-Neural-Control"><img src="https://raw.githubusercontent.com/AmirHajibeygi/Ball-Plate-Fuzzy-Neural-Control/main/images/Figure_01.png" alt="Ball-and-plate experimental platform" width="100%"></a><br><b>Ball-and-plate control</b><br>Experimental control · Fuzzy supervision · Neural networks</td>
+<td width="50%" align="center"><a href="https://github.com/AmirHajibeygi/PFD-Computer-Vision-Digitization"><img src="https://raw.githubusercontent.com/AmirHajibeygi/PFD-Computer-Vision-Digitization/main/figures/figure_09.png" alt="Process flow diagram digitization result" width="100%"></a><br><b>Process diagram digitization</b><br>Computer vision · Equipment and stream recognition</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/AmirHajibeygi/Cuckoo-Optimization-Neural-Distillation-Control"><img src="https://raw.githubusercontent.com/AmirHajibeygi/Cuckoo-Optimization-Neural-Distillation-Control/main/figures/coa-search.gif" alt="Animated illustration of cuckoo optimization" width="100%"></a><br><b>Cuckoo optimization for distillation</b><br>Population search · Neural modeling · Control</td>
+<td width="50%" align="center"><a href="https://github.com/AmirHajibeygi/Methyl-Formate-Distillation-LSTM-Control"><img src="https://raw.githubusercontent.com/AmirHajibeygi/Methyl-Formate-Distillation-LSTM-Control/main/ANN_Controller/evaluation_results_200_1000.png" alt="Distillation neural-controller evaluation plot" width="100%"></a><br><b>Neural distillation modeling</b><br>LSTM · Dynamic simulation · Process control</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/AmirHajibeygi/Photobioreactor-Nonlinear-Control"><img src="https://raw.githubusercontent.com/AmirHajibeygi/Photobioreactor-Nonlinear-Control/main/SIM/S1/Result/1.jpg" alt="Photobioreactor simulation result" width="100%"></a><br><b>Photobioreactor control</b><br>Bioprocesses · Nonlinear control · Simulink</td>
+<td width="50%" align="center"><a href="https://github.com/AmirHajibeygi/Hydraulic-Network-Newton-Homotopy"><img src="https://raw.githubusercontent.com/AmirHajibeygi/Hydraulic-Network-Newton-Homotopy/main/figures/network-medium.png" alt="Hydraulic network visualization" width="100%"></a><br><b>Hydraulic network analysis</b><br>Nonlinear equations · Newton methods · Continuation</td>
 </tr>
 </table>
+
+## Research at a glance
+
+| **Understand the process** | **Develop methods** | **Evaluate behavior** |
+| --- | --- | --- |
+| Dynamic models, transport, separation and process diagrams | Numerical methods, optimization, machine learning and control | Simulations, response plots and experimental setups |
 
 ## Selected projects
 
@@ -52,6 +62,11 @@ Nonlinear process modeling and a comparison of multiloop control, LQR, and obser
 `Bioreactors` `LQR` `State estimation`
 
 ### Data-driven modeling & process intelligence
+
+**[Cuckoo optimization for neural distillation models](https://github.com/AmirHajibeygi/Cuckoo-Optimization-Neural-Distillation-Control)**  
+A study of cuckoo-inspired search for neural models and temperature control, with animated illustrations of the algorithm.  
+`Optimization` `Neural networks` `Distillation`
+
 
 **[LSTM modeling and neural control of a distillation column](https://github.com/AmirHajibeygi/Methyl-Formate-Distillation-LSTM-Control)**  
 Dynamic models and a neural controller developed using data from an Aspen Dynamics and MATLAB/Simulink workflow.  
