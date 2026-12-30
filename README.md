@@ -20,6 +20,21 @@ I am interested in how a mathematical model becomes a useful engineering tool: f
 
 **Current interests:** process systems engineering · nonlinear and optimal control · neural dynamic models · computer vision for process diagrams · transport phenomena
 
+## A glimpse of the work
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/AmirHajibeygi/Ball-Plate-Fuzzy-Neural-Control"><img src="https://raw.githubusercontent.com/AmirHajibeygi/Ball-Plate-Fuzzy-Neural-Control/main/images/Figure_01.png" alt="Experimental ball-and-plate platform" width="100%"></a>
+<br><b>Experimental control</b><br>Ball-and-plate platform with fuzzy supervision
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/AmirHajibeygi/PFD-Computer-Vision-Digitization"><img src="https://raw.githubusercontent.com/AmirHajibeygi/PFD-Computer-Vision-Digitization/main/figures/figure_09.png" alt="Process flow diagram digitization result" width="100%"></a>
+<br><b>Process intelligence</b><br>Equipment, streams, and control connections
+</td>
+</tr>
+</table>
+
 ## Selected projects
 
 ### Control & experimental systems
