@@ -1,16 +1,78 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**AmirHajibeygi/AmirHajibeygi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Amir Hajibeygi
 
-Here are some ideas to get you started:
+### Process Systems Engineering · Control · Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Modeling complex processes, designing controllers, and connecting algorithms to engineering systems.**
+
+[Research projects](#selected-projects) · [Methods & tools](#methods--tools) · [ORCID](https://orcid.org/0009-0002-9485-4535) · [Email](mailto:Amir.hajibeygi81@sharif.edu)
+
+</div>
+
+---
+
+## About me
+
+I am an M.Sc. student in the Department of Chemical and Petroleum Engineering at **Sharif University of Technology**. My work spans process dynamics, advanced control, numerical modeling, and data-driven methods.
+
+I am interested in how a mathematical model becomes a useful engineering tool: from understanding a process and designing an algorithm to evaluating its behavior in simulation or on an experimental setup.
+
+**Current interests:** process systems engineering · nonlinear and optimal control · neural dynamic models · computer vision for process diagrams · transport phenomena
+
+## Selected projects
+
+### Control & experimental systems
+
+**[Ball-and-plate control with fuzzy supervision](https://github.com/AmirHajibeygi/Ball-Plate-Fuzzy-Neural-Control)**  
+An experimental two-axis platform combining PID, state feedback, integral sliding-mode control, neural approximations, and a fuzzy supervisor.  
+`Control` `Arduino` `Python` `Experiments`
+
+**[Nonlinear control of a photobioreactor](https://github.com/AmirHajibeygi/Photobioreactor-Nonlinear-Control)**  
+A MATLAB/Simulink study of process sensitivity, feedback linearization, sliding-mode control, feedforward compensation, and state estimation.  
+`Bioprocesses` `Nonlinear control` `Simulink`
+
+**[Modern control of a bioethanol bioreactor](https://github.com/AmirHajibeygi/Bioethanol-Bioreactor-Modern-Control)**  
+Nonlinear process modeling and a comparison of multiloop control, LQR, and observer-based state feedback.  
+`Bioreactors` `LQR` `State estimation`
+
+### Data-driven modeling & process intelligence
+
+**[LSTM modeling and neural control of a distillation column](https://github.com/AmirHajibeygi/Methyl-Formate-Distillation-LSTM-Control)**  
+Dynamic models and a neural controller developed using data from an Aspen Dynamics and MATLAB/Simulink workflow.  
+`LSTM` `Dynamic modeling` `Process control`
+
+**[Computer-vision digitization of process flow diagrams](https://github.com/AmirHajibeygi/PFD-Computer-Vision-Digitization)**  
+Recognition of equipment and instruments, reconstruction of process streams, and tracing of candidate control connections in process diagrams.  
+`Computer vision` `Process diagrams` `Python`
+
+### Numerical engineering
+
+**[Hydraulic networks with Newton-type solving and continuation](https://github.com/AmirHajibeygi/Hydraulic-Network-Newton-Homotopy)**  
+Steady-state network equations, nonlinear solution, optional pump continuation, and an interactive network visualization.  
+`Numerical methods` `Hydraulics` `Python`
+
+Explore the [full repository collection](https://github.com/AmirHajibeygi?tab=repositories) for work on distillation, transport, heat transfer, and optimization.
+
+## Methods & tools
+
+| Area | Methods and applications |
+| --- | --- |
+| **Process modeling** | Dynamic simulation, mass and energy balances, bioreactors, distillation |
+| **Control** | PID, state feedback, nonlinear control, LQR, observers, fuzzy supervision |
+| **Data-driven methods** | Neural networks, recurrent models, computer vision |
+| **Numerical methods** | ODE/PDE discretization, nonlinear equations, optimization, finite-volume methods |
+| **Tools** | Python · MATLAB/Simulink · Aspen Plus Dynamics · Arduino |
+
+## Research outputs
+
+Project READMEs describe their authors, methods, results, and reproducibility limits. Where a project has a public research record or publication, its repository can link to the corresponding DOI and citation.
+
+---
+
+<div align="center">
+
+**Amir Hajibeygi** · Sharif University of Technology  
+[ORCID](https://orcid.org/0009-0002-9485-4535) · [Amir.hajibeygi81@sharif.edu](mailto:Amir.hajibeygi81@sharif.edu)
+
+</div>
