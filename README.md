@@ -81,7 +81,7 @@ Explore the [full repository collection](https://github.com/AmirHajibeygi?tab=re
 
 ## Research outputs
 
-Project READMEs describe their authors, methods, results, and reproducibility limits. Where a project has a public research record or publication, its repository can link to the corresponding DOI and citation.
+Project READMEs describe methods, results, and reproducibility limits. The ball-and-plate datasets and control codes are available in a [Zenodo research-data archive](https://doi.org/10.5281/zenodo.25719576). This DOI identifies the data archive.
 
 ---
 
